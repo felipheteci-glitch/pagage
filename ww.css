@@ -1,0 +1,22 @@
+button {
+    padding: 15px 40px;
+    font-size: 18px;
+    border: none;
+    background-color: #25D366; /* verde WhatsApp */
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+body {
+    color: white;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background-image: url('Black\ Background\ Barbershop\ Peel\ and\ Stick\ Wallpaper.jfif');
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-attachment: none;
+}

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agendamento</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background-color: #000;
+            color: white;
+            margin: 20px;
+        }
+
+        h2 {
+            color: white;
+        }
+
+        label {
+            font-size: 18px;
+            font-weight: bold;
+            color: white;
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        select {
+            width: 250px;
+            padding: 10px;
+            border-radius: 8px;
+            border: none;
+            background-color: #1a1a1a;
+            color: white;
+            font-size: 16px;
+            outline: none;
+            transition: 0.3s;
+        }
+
+        select:hover {
+            background-color: #2a2a2a;
+        }
+
+        select:focus {
+            border: 2px solid #4CAF50;
+        }
+
+        button {
+            padding: 12px 20px;
+            background: #4CAF50;
+            border: none;
+            color: white;
+            font-size: 18px;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 20px;
+        }
+
+        button:hover {
+            background: #3e8c42;
+        }
+    </style>
+</head>
+
+<body>
+
+<h2>Agendamento</h2>
+
+<form action="https://api.web3forms.com/submit" method="POST">
+
+    <!-- ❗ TROQUE pela sua Access Key -->
+    <input type="hidden" name="access_key" value="SUA_ACCESS_KEY_AQUI">
+
+    <label>Escolha o serviço:</label>
+    <select name="servico">
+        <option>Corte Masculino</option>
+        <option>Barba</option>
+        <option>Corte + Barba</option>
+        <option>Sobrancelha</option>
+        <option>Sobrancelha + Corte Masculino</option>
+        <option>Sobrancelha + Corte Masculino + Barba</option>
+        <option>Sobrancelha + Corte Masculino + Barba + Alisamento</option>
+        <option>Alisamento</option>
+    </select>
+
+    <br><br>
+
+    <label>Dia da semana:</label>
+    <select name="dia">
+        <option>Segunda</option>
+        <option>Terça</option>
+        <option>Quarta</option>
+        <option>Quinta</option>
+        <option>Sexta</option>
+        <option>Sábado</option>
+    </select>
+
+    <br><br>
+
+    <label>Escolha o horário:</label>
+    <select name="horario">
+        <option>13:20</option>
+        <option>15:00</option>
+        <option>16:05</option>
+        <option>17:00</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">ENVIAR</button>
+</form>
+
+</body>
+</html>

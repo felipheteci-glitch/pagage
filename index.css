@@ -1,0 +1,52 @@
+body {
+    color: white;
+    background-color: black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px;
+}
+
+a {
+    color: white;
+    text-decoration: none;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid white;
+}
+
+.center {
+    text-align: center;
+}
+
+footer img {
+    width: 43px;
+    height: 40px;
+    border-radius: none;
+}
+
+button {
+    padding: 15px 40px;
+    font-size: 18px;
+    border: none;
+    background-color: #25D366; /* verde WhatsApp */
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+body {
+    background-image: url('Black\ Background\ Barbershop\ Peel\ and\ Stick\ Wallpaper.jfif');
+    background-size: cover;       
+    background-repeat: no-repeat; 
+    background-attachment: none;
+}
+
